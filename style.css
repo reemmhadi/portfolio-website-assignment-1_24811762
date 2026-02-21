@@ -80,3 +80,15 @@ p {
     color: #f685bf;
     text-shadow: 10px 10px 1px #ffffff;
 }
+
+.projects-title {
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+    font-family:'your doodle font';
+    font-weight:normal;
+    text-shadow: 1px 1px 1px rgb(0, 0, 0);
+    position: fixed;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
