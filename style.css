@@ -65,6 +65,13 @@ p {
     display: inline-block;
 }
 
+.navbar a:hover {
+    color: #f6859a;
+    background-color: #fff;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
 
 
 
