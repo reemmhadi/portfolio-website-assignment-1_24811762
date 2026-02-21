@@ -7,6 +7,46 @@ body {
     box-shadow: 1100px 400px 300px 300px #f6859a;
 }
 
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 130px;
+    font-family:'loving season';
+    font-weight:normal;
+    text-shadow: 1px 1px 1px rgb(0, 0, 0);
+    position: fixed;
+    top: 20%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+p {
+    color: #efb0b0;
+    font-size: 70px;
+    font-family:'your doodle font';
+    font-weight:normal;
+    text-shadow: 1px 1px 1px #010101;
+    position: fixed;
+    top: 40%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+}
+
+.description {
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-family:'start story', sans-serif;
+    text-align: center;
+    font-weight:normal;
+    line-height: 1.5;
+    width: 650px;
+    position: absolute;
+    top: 70%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+}
+
 
 
 
