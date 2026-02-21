@@ -72,6 +72,11 @@ p {
     transition: all 0.3s ease;
 }
 
-
-
-
+.letter.r {
+    position: fixed;
+    top: 5%;
+    left: 75%;
+    font-size: 400px;
+    color: #f685bf;
+    text-shadow: 10px 10px 1px #ffffff;
+}
