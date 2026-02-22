@@ -92,3 +92,34 @@ p {
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+
+  width: 90vw;
+  height: 60vh;
+
+  margin-left: 70px; 
+  margin-top: 220px;
+}
+
+.project {
+  aspect-ratio: 1 / 1;
+  background-color:#f6859a;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: 'start story', sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  color:#ffffff;
+
+  border: 4px solid #ffffff;
+}
+
