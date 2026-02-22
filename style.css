@@ -123,3 +123,10 @@ p {
   border: 4px solid #ffffff;
 }
 
+:hover .project {
+  background-color: #f685bf;
+  color: #ffffff;
+  border-color: #ffffff;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
