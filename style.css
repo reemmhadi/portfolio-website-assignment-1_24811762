@@ -151,16 +151,17 @@ p {
 }
 
 .drop.message {
-    color: rgb(255, 255, 255);
+    color:#efb0b0;
     font-size: 2em;
     font-family:'start story', sans-serif;
     text-align: left;
+    text-shadow: 1px 1px 1px #010101;
     font-weight:normal;
     line-height: 2;
     
     position: absolute;
     top: 30%;
-    left: 15%;
+    left: 17%;
     transform: translate(-50%, -50%);
 }
 
@@ -174,7 +175,7 @@ p {
     width: 500px;
     
     position: absolute;
-    top: 40%;
+    top: 41%;
     left: 20%;
     transform: translate(-50%, -50%);
 }
@@ -188,8 +189,8 @@ p {
     line-height: 2;
     
     position: absolute;
-    top: 50%;
-    left: 15%;
+    top: 52%;
+    left: 14%;
     transform: translate(-50%, -50%);
 }
 
@@ -202,25 +203,25 @@ p {
     line-height: 2;
     
     position: absolute;
-    top: 60%;
-    left: 15%;
+    top: 62%;
+    left: 19%;
     transform: translate(-50%, -50%);
 }
 
 .contact-phone-icon {
     position: absolute;
-    top: 50%;
-    left: 10%;
+    top: 55%;
+    left: 5%;
     transform: translate(-50%, -50%);
-    width: 30px;
-    height: 30px;
+    width: 45px;
+    height: 45px;
 }
 
 .contact-email-icon {
     position: absolute;
-    top: 60%;
-    left: 10%;
+    top: 65%;
+    left: 5%;
     transform: translate(-50%, -50%);
-    width: 30px;
-    height: 30px;
+    width: 45px;
+    height: 45px;
 }
