@@ -207,6 +207,20 @@ p {
     transform: translate(-50%, -50%);
 }
 
+.contact-phone-icon {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+}
 
-
-
+.contact-email-icon {
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+}
