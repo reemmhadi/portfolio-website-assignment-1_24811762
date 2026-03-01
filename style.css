@@ -150,5 +150,63 @@ p {
     transform: translate(-50%, -50%);
 }
 
+.drop.message {
+    color: rgb(255, 255, 255);
+    font-size: 2em;
+    font-family:'start story', sans-serif;
+    text-align: left;
+    font-weight:normal;
+    line-height: 2;
+    
+    position: absolute;
+    top: 30%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+}
+
+.contact-description {
+    color: rgb(255, 255, 255);
+    font-size: 1.5em;
+    font-family:'start story', sans-serif;
+    text-align: left;    
+    font-weight:normal;
+    line-height: 2;
+    width: 500px;
+    
+    position: absolute;
+    top: 40%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+}
+
+.contact-phone {
+    color: rgb(255, 255, 255);
+    font-size: 1.5em;
+    font-family:'start story', sans-serif;
+    text-align: left;
+    font-weight:normal;
+    line-height: 2;
+    
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+}
+
+.contact-email {
+    color: rgb(255, 255, 255);
+    font-size: 1.5em;
+    font-family:'start story', sans-serif;
+    text-align: left;
+    font-weight:normal;
+    line-height: 2;
+    
+    position: absolute;
+    top: 60%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+}
+
+
 
 
