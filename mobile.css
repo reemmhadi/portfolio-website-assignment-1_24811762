@@ -1,0 +1,52 @@
+@media (max-width: 768px) {
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+
+  width: 200px;
+  height: 100%;
+
+  background: linear-gradient(180deg,#f685bf,#d37df3, #f6859a);
+
+  display: flex;
+  flex-direction: column;
+  padding-top: 70px;
+
+  transition: left 0.4s ease;
+}
+
+#menu-toggle:checked + .menu-icon + .navbar {
+  left: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 40px;
+  padding: 8px 10px;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: white;
+  color: #f6859a;
+}
+
+}

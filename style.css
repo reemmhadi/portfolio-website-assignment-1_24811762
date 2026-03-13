@@ -1,6 +1,7 @@
 body {
     margin: 0;
     height: 100vh;
+    width: 100vw;
     background: linear-gradient(90deg, #f685bf,#d37df3); 
     box-shadow: 1100px 400px 300px 300px #f6859a;
 }
