@@ -84,7 +84,7 @@ body {
     text-shadow: 10px 10px 1px #ffffff;
     line-height: 1;
     font-weight: normal;
-     filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #ffcc99);
+    filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #f6859a);
 }
 .projects-title {
     color: rgb(255, 255, 255);

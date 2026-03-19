@@ -99,6 +99,7 @@ main .home-subtitle {
     margin-left: 250px;
     line-height: 1;
     font-weight: normal;
+    filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #f6859a);
 }
 
   .projects-title {
