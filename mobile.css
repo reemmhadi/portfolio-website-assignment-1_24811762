@@ -1,11 +1,13 @@
 @media (max-width: 768px) {
 
+  /* mobile body */
   body {
       width: auto;
       height: auto;
       padding: 0 10px;
   }
 
+  /* mobile main layout */
   main {
       display: flex;
       flex-direction: column;
@@ -15,10 +17,12 @@
       text-align: center;
   }
 
+  /* hide checkbox */
   #menu-toggle {
       display: none;
   }
 
+  /* hamburger icon */
   .menu-icon {
       position: fixed;
       top: 15px;
@@ -28,13 +32,13 @@
       z-index: 1001;
   }
 
+  /* mobile sidebar nav */
   .navbar {
       position: fixed;
       top: 0;
       left: -250px;
       width: 200px;
       height: 100%;
-      
       background: linear-gradient(180deg,#f685bf,#d37df3,#f6859a);
       display: flex;
       flex-direction: column;
@@ -42,192 +46,192 @@
       transition: left 0.4s ease;
   }
 
+  /* open menu */
   #menu-toggle:checked + .menu-icon + .navbar {
       left: 0;
   }
 
+  /* nav links */
   .navbar a {
       font-size: 40px;
       padding: 10px;
   }
 
-main .home-title,
-main .home-subtitle,
-main .description:not(.contact-description) {
-    position: static;
-    transform: none;
-    left: auto;
-    top: auto;
-    
-    margin: 0 auto;
-    width: 100%;
-    text-align: center;
-}
+  /* homepage text reset */
+  main .home-title,
+  main .home-subtitle,
+  main .description:not(.contact-description) {
+      position: static;
+      transform: none;
+      left: auto;
+      top: auto;
+      margin: 0 auto;
+      width: 100%;
+      text-align: center;
+  }
 
-main .home-title {
-    font-size: 4.5em;
-    margin-top: 50px;
-    margin-bottom: 25px;
-}
+  /* mobile title */
+  main .home-title {
+      font-size: 4.5em;
+      margin-top: 50px;
+      margin-bottom: 25px;
+  }
 
+  /* mobile subtitle */
+  main .home-subtitle {
+      font-size: 2em;
+      margin-bottom: 30px;
+  }
 
-main .home-subtitle {
-    font-size: 2em;
-    margin-bottom: 30px;
-}
-
-
+  /* mobile description */
   main .description {
       font-size: 1.2em;
       line-height: 1.6;
       width: 100%;
       max-width: 500px;
-      
       margin: 0 auto 45px auto;
       white-space: normal;
       word-break: normal;
       overflow-wrap: break-word;
   }
 
+  /* mobile R */
   .letter.r {
-    position: static;
-    display: block;
-    text-align: center;
-    font-size: 200px;
-    
-    margin-top: 150px;
-    margin-left: 250px;
-    line-height: 1;
-    font-weight: normal;
-    filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #f6859a);
-}
+      position: static;
+      display: block;
+      text-align: center;
+      font-size: 200px;
+      margin-top: 150px;
+      margin-left: 250px;
+      line-height: 1;
+      font-weight: normal;
+      filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #f6859a);
+  }
 
+  /* mobile projects title */
   .projects-title {
       position: static;
       transform: none;
       top: auto;
       left: auto;
-
       margin-top: -55px;
       margin-bottom: 10px;
       text-align: center;
       font-size: 3em;
   }
 
+  /* mobile projects grid */
   .projects {
       display: grid;
       grid-template-columns: 1fr;
       gap: 30px;
-
       width: 94%;
       margin: 0 auto 70px auto;
       padding: 0;
   }
 
+  /* mobile project box */
   .project {
       width: 100%;
       height: 300px;
       display: flex;
       align-items: center;
       justify-content: center;
-
       font-size: 2em;
       border-width: 4px;
   }
 
-body.contact main {
-    display: block;
-    padding-top: 0;
-}
+  /* contact page layout */
+  body.contact main {
+      display: block;
+      padding-top: 0;
+  }
 
-.contact-title {
-    position: absolute;
-    font-size: 3em;
-    top: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    
-    text-align: center;   
-    width: 100%;          
-    max-width: 500px;
-}
+  /* contact title */
+  .contact-title {
+      position: absolute;
+      font-size: 3em;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      width: 100%;
+      max-width: 500px;
+  }
 
-.drop-message {
-    position: static;
-    margin-top: 65px;
-    margin-bottom: 20px;
-    font-size: 1.8em;
+  /* drop message */
+  .drop-message {
+      position: static;
+      margin-top: 65px;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      width: 90%;
+      margin-left: 100%;  
+      margin-right: 0;
+      text-align: left;
+  }
 
-    width: 90%;
-    margin-left: 100%;  
-    margin-right: 0;    
-    text-align: left;   
-}
+  /* contact description */
+  .contact-description {
+      position: static;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+      width: 90%;
+      margin-left: 95%;
+      margin-right: 0;
+      text-align: left;
+  }
 
+  /* phone text */
+  .contact-phone {
+      position: absolute;
+      top: 40%;
+      left: 45%;
+      transform: translateX(-50%);
+      font-size: 1.5em;
+  }
 
-.contact-description {
-    position: static;
-    margin-top: 50px;
-    margin-bottom: 20px;
-    font-size: 1.5em;
+  /* email text */
+  .contact-email {
+      position: absolute;
+      top: 48%;
+      left: 57%;
+      transform: translateX(-50%);
+      font-size: 1.4em;
+  }
 
-    width: 90%;
-    margin-left: 95%;   
-    margin-right: 0;   
-    text-align: left;
-}
+  /* icons */
+  .contact-phone-icon,
+  .contact-email-icon {
+      position: absolute;
+  }
 
+  /* phone icon */
+  .contact-phone-icon {
+      top: 45%;
+      left: 10%;
+      width: 45px;
+      height: 45px;
+  }
 
+  /* email icon */
+  .contact-email-icon {
+      top: 53%;
+      left: 10%;
+      width: 45px;
+      height: 45px;
+  }
 
-.contact-phone {
-    position: absolute;
-    top: 40%;
-    left: 45%;
-    transform: translateX(-50%);
-    font-size: 1.5em;
-}
-
-.contact-email {
-    position: absolute;
-    top: 48%;
-    left: 57%;
-    transform: translateX(-50%);
-    font-size: 1.4em;
-}
-
-
-.contact-phone-icon,
-.contact-email-icon {
-    position: absolute;
-}
-
-.contact-phone-icon {
-    top: 45%;
-    left: 10%;
-    width: 26px;
-    height: 26px;
-    width: 45px;
-    height: 45px;
-}
-
-
-.contact-email-icon {
-    top: 53%;
-    left: 10%;
-    width: 26px;
-    height: 26px;
-    width: 45px;
-    height: 45px;
-}
-
-.contact-form {
-    position: absolute;
-    top: 60%;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80%;
-    padding: 20px;
-    font-size: 1em;
-}
+  /* contact form */
+  .contact-form {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      padding: 20px;
+      font-size: 1em;
+  }
 
 }

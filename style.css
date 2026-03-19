@@ -1,8 +1,10 @@
+/* page background */
 body {
     margin: 0;
     background: linear-gradient(90deg, #f685bf,#d37df3);
 }
 
+/* big homepage title */
 .home-title {
     color: rgb(255, 255, 255);
     font-size: 8.125em;
@@ -16,6 +18,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* homepage subtitle */
 .home-subtitle {
     color: #f3b6b6;
     font-size: 4.375em;
@@ -29,6 +32,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* homepage paragraph */
 .description {
     color: rgb(255, 255, 255);
     font-size: 1.5em;
@@ -44,6 +48,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* top navigation bar */
 .navbar{
     font-family:'your doodle font', sans-serif;
     font-size: 3.75em;
@@ -58,6 +63,7 @@ body {
     z-index: 1000;
 }
 
+/* nav links */
 .navbar a {
     color: #fff;
     text-decoration: none;
@@ -65,6 +71,7 @@ body {
     display: inline-block;
 }
 
+/* nav hover */
 .navbar a:hover {
     color: #f6859a;
     background-color: #fff;
@@ -72,6 +79,7 @@ body {
     transition: all 0.3s ease;
 }
 
+/* big R */
 .letter.r {
     font-family: 'Loving season';
     position: fixed;
@@ -86,6 +94,8 @@ body {
     font-weight: normal;
     filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #f6859a);
 }
+
+/* projects page title */
 .projects-title {
     color: rgb(255, 255, 255);
     font-size: 3.75em;
@@ -99,6 +109,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* projects grid */
 .projects {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -112,6 +123,7 @@ body {
   margin-top: 220px;
 }
 
+/* project box */
 .project {
   aspect-ratio: 1 / 1;
 
@@ -129,14 +141,17 @@ body {
   border: 4px solid #ffffff;
 }
 
+/* odd project colour */
 .project:nth-child(odd) {
   background-color: #f685bf
 }
 
+/* even project colour */
 .project:nth-child(even) {
   background-color: #f6859a;
 }
 
+/* project hover */
 .project:hover {
   background-color: #f685bf;
   color: #ffffff;
@@ -144,10 +159,12 @@ body {
   transform: scale(1.05);
 }
 
+/* odd hover */
 .project:nth-child(odd):hover {
   background-color: #f6859a
 }
 
+/* contact page title */
 .contact-title {
     color: rgb(255, 255, 255);
     font-size: 3.75em;
@@ -161,6 +178,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* drop me a message text */
 .drop-message {
     color:#f3b6b6;
     font-size: 2em;
@@ -176,6 +194,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* contact description */
 .contact-description {
     color: rgb(255, 255, 255);
     font-size: 1.5em;
@@ -191,6 +210,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* phone number */
 .contact-phone {
     color: rgb(255, 255, 255);
     font-size: 1.5em;
@@ -205,6 +225,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* email text */
 .contact-email {
     color: rgb(255, 255, 255);
     font-size: 1.5em;
@@ -219,6 +240,7 @@ body {
     transform: translate(-50%, -50%);
 }
 
+/* phone icon */
 .contact-phone-icon {
     position: absolute;
     top: 55%;
@@ -228,6 +250,7 @@ body {
     height: 45px;
 }
 
+/* email icon */
 .contact-email-icon {
     position: absolute;
     top: 65%;
@@ -237,6 +260,7 @@ body {
     height: 45px;
 }
 
+/* contact form box */
 .contact-form {
     font-family: 'start story';
     font-size: 1.25em;
@@ -257,21 +281,24 @@ body {
     gap: 10px;
 }
 
+/* form inputs */
 .contact-form input,
 .contact-form textarea {
     font-family: 'typewriter', monospace;
     font-size: 1em;
     color:#0b0a0a;
     padding: 10px;
-    border-radius: 10px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+    border-radius: 10px;
     border: 3px solid #f685bf;
 }
 
+/* input focus */
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: 2px solid #f6859a;
 }
 
+/* form button */
 .contact-form button {
     padding: 15px;
     border-radius: 10px;
@@ -285,8 +312,8 @@ body {
     transition: all 0.3s ease;
 }
 
+/* button hover */
 .contact-form button:hover {
     background-color: #f685bf;
     color: #ffffff;
 }
-
