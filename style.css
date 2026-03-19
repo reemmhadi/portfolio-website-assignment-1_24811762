@@ -355,3 +355,17 @@ body {
     transform: scale(1.02);
     transition: 0.3s ease;
 }
+
+/* Center the video on main screen */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+}
+
+/* Default video size for desktop */
+.video-container iframe {
+    width: 640px;
+    height: 420px;
+    border-radius: 10px;
+}
