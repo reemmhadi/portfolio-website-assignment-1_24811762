@@ -350,3 +350,8 @@ body {
     margin: 20px auto;
 }
 
+.report-container img:hover {
+    box-shadow: 0 0 20px #f6859a;
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
