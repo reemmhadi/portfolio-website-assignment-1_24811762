@@ -1,28 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
- 
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Report</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="mobile.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+
+    <!-- Main and mobile stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
 </head>
 
 <body>
 
+<!-- Mobile menu toggle -->
 <input type="checkbox" id="menu-toggle">
-
 <label for="menu-toggle" class="menu-icon">☰</label>
 
-  <nav class="navbar">
-  <a href="index.html">Home</a>
-  <a href="project.html">Projects</a>
-  <a href="contact.html">Contact</a>
-  <a href="videoDemo.html">VideoDemo</a>
-  <a href="report.html">Report</a>
+<!-- Navigation bar -->
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="project.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="videoDemo.html">VideoDemo</a>
+    <a href="report.html">Report</a>
 </nav>
 
-</body>
+<main>
 
+<section class="report-container">
+
+    <!-- Main heading -->
+    <h1>Portfolio Report</h1>
+
+    <!-- PAGE EXPLANATIONS -->
+    <h2>Index.html – Home Page</h2>
+    <p>The index.html page is the main landing page of my portfolio and the first thing visitors see. It introduces who I am by showing my name, my role, and a short description so users immediately understand the purpose of the site. At the top, I included a navigation bar that links to all the other pages, and I also added a hamburger menu for mobile devices. The main content includes my name in a large heading and a short introduction underneath. I also added a decorative “R” on the left side of the page to give the homepage more personality and make it visually unique.</p>
+
+    <h2>Project.html – Projects Page</h2>
+    <p>The project.html page displays all of my projects in a simple and organised layout. It uses the same navigation bar and mobile menu setup as the other pages. The main section contains a title and a grid of six project boxes, each with its own heading. I kept the layout clean and consistent so it is easy to scroll through and see everything at a glance. The purpose of this page is to show the work I’ve done in a clear and straightforward way.</p>
+
+    <h2>Contact.html – Contact Page</h2>
+    <p>The contact.html page is where people can get in touch with me. I kept the design simple so it’s easy to understand. It starts with the same navigation bar and mobile menu as the other pages. The main content includes a title, a short message, and a description explaining how people can reach me. I added my phone number and email, along with icons to make the page more visual. I also included a contact form where users can enter their name, email, and a message. The form uses labels and inputs, and it sends the message using the mailto action. I wanted this page to be clear and easy to use so people can contact me without any confusion.</p>
+
+    <h2>Report.html – Report Page</h2>
+    <p>The report.html page is where I included the full written report for my project. I used headings and paragraphs to make everything easy to read. The navigation bar stays the same as the other pages so the layout is consistent. This page contains all my explanations for each HTML page, my CSS files, the validation, and my reflection. I kept the layout simple so the report looks neat and organised when viewed on the website.</p>
+
+    <h2>VideoDemo.html – Video Demonstration Page</h2>
+    <p>The videoDemo.html page is where I added my final video demonstration. It uses the same navigation bar and layout as the rest of the site. I placed the video in the centre of the page so users can watch it easily without leaving the website. The video shows how my site works, the different pages, and the features I built. I kept this page simple because the video is the main focus.</p>
+
+    <h2>Style.css – Main Stylesheet</h2>
+    <p>My style.css file controls the main design and layout of the whole website. I used a pink and purple gradient background on every page to keep the theme consistent. I used different custom fonts to match the style I wanted, like a large decorative font for titles and a softer handwritten one for paragraphs. The navigation bar has a gradient background and hover effects so it stands out. On the homepage, I positioned the title, subtitle, and description using fixed and absolute positioning to create a centred layout. I also added a large glowing “R” on the right side as a decorative element. For the projects page, I used CSS Grid to make a 3×2 layout for the project boxes, each with hover effects and alternating colours. On the contact page, I styled the text, icons, and the form box with a white background, rounded corners, and a coloured border to make it look clean. Overall, this stylesheet controls the colours, fonts, layout, and overall look of the website.</p>
+
+    <h2>Mobile.css – Mobile Stylesheet</h2>
+    <p>My mobile.css file handles the responsive design for screens under 768px. I changed the layout so the website works properly on phones. The biggest change is the navigation bar, which becomes a sliding sidebar menu that opens when the hamburger icon is clicked. I also reset the homepage text positions because the desktop version uses fixed positioning, so on mobile I made the title, subtitle, and description stack normally in the centre. The big “R” logo is also moved so it doesn’t overlap.</p>
+
+    <h2>Design Influences and Style Choices</h2>
+    <p>When I started designing my website, I wanted it to feel personal and creative, not just a plain portfolio. I chose the pink and purple gradient because I like soft, bright colours that stand out but still look clean. I also looked at a few modern portfolio sites for inspiration, especially ones that use big headings, simple layouts, and strong colour themes. I didn’t copy any specific site, but I liked the idea of having a bold homepage with my name in the centre and a decorative element on the side, which is why I added the big glowing “R”. For fonts, I picked a decorative title font to make the headings feel more expressive, and a softer handwritten style for the paragraphs so the text feels friendly and not too formal.</p>
+
+    <!-- VALIDATION SECTION -->
+    <h2>HTML Validation Screenshot – index.html</h2>
+    <img src="error-index-validation.png" alt="index page error">
+    <img src="fixed-index-validation.png" alt="index page fixed">
+
+    <h2>HTML Validation Screenshot – project.html</h2>
+    <img src="project-validation.png" alt="project page validation">
+
+    <h2>HTML Validation Screenshot – contact.html</h2>
+    <img src="contact-validation.png" alt="contact page validation">
+
+    <h2>HTML Validation Screenshot – report.html</h2>
+    <img src="error-report-validation.png" alt="report page error">
+
+    <!-- GITHUB SECTION -->
+    <h2>GitHub Usage</h2>
+    <p>Throughout the development of this project, I used GitHub to manage my code and track my progress. I made regular commits on different dates to show how the website developed over time. My commits include updates to the layout, changes to the CSS, improvements to the mobile version, and fixes after validation. Using GitHub helped me keep everything organised and made it easy to go back and check what I changed at each stage.</p>
+
+    <!-- REFLECTION -->
+    <h2>Reflection</h2>
+    <p>I actually enjoyed this project, especially the design part, because I like making things look nice and adding my own style to it. The hardest part was getting the whole portfolio to work properly on mobile, because I had to move things around and rethink the layout a lot. Even though it was challenging, it helped me understand how websites work behind the scenes and how important it is to make them fit different screen sizes. I also learned a lot about HTML and CSS, and once I got used to them, I found the code pretty simple and easy to work with. Overall, I feel like I understand web design much better now.</p>
+
+    <!-- REFERENCES -->
+    <h2>References</h2>
+    <p>AI was used for assistance.</p>
+
+</section>
+
+</main>
+
+</body>
 </html>
