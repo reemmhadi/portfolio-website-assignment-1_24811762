@@ -234,4 +234,50 @@
       font-size: 1em;
   }
 
+    /* Main report container */
+.report-container {
+    width: 90%;
+    margin: -35px auto 0 auto; 
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+}
+
+/* Main title */
+.report-container h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Section titles */
+.report-container h2 {
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph text */
+.report-container p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Images */
+.report-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.report-container img:hover {
+    box-shadow: 0 0 20px #f6859a;
+    transform: scale(1.02);
+}
+
 }
