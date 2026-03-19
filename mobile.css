@@ -280,6 +280,10 @@
     transform: scale(1.02);
 }
 
-
+/* Center video for mobile */
+.video-container iframe {
+    width: 90%;      
+    height: 220px;   
+}
 
 }
