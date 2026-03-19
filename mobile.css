@@ -133,3 +133,100 @@ main .home-subtitle {
       font-size: 2em;
       border-width: 4px;
   }
+
+body.contact main {
+    display: block;
+    padding-top: 0;
+}
+
+.contact-title {
+    position: absolute;
+    font-size: 3em;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    text-align: center;   
+    width: 100%;          
+    max-width: 500px;
+}
+
+.drop-message {
+    position: static;
+    margin-top: 65px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+
+    width: 90%;
+    margin-left: 100%;  
+    margin-right: 0;    
+    text-align: left;   
+}
+
+
+.contact-description {
+    position: static;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+
+    width: 90%;
+    margin-left: 95%;   
+    margin-right: 0;   
+    text-align: left;
+}
+
+
+
+.contact-phone {
+    position: absolute;
+    top: 40%;
+    left: 45%;
+    transform: translateX(-50%);
+    font-size: 1.5em;
+}
+
+.contact-email {
+    position: absolute;
+    top: 48%;
+    left: 57%;
+    transform: translateX(-50%);
+    font-size: 1.4em;
+}
+
+
+.contact-phone-icon,
+.contact-email-icon {
+    position: absolute;
+}
+
+.contact-phone-icon {
+    top: 45%;
+    left: 10%;
+    width: 26px;
+    height: 26px;
+    width: 45px;
+    height: 45px;
+}
+
+
+.contact-email-icon {
+    top: 53%;
+    left: 10%;
+    width: 26px;
+    height: 26px;
+    width: 45px;
+    height: 45px;
+}
+
+.contact-form {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    padding: 20px;
+    font-size: 1em;
+}
+
+}
