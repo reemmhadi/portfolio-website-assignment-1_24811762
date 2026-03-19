@@ -1,31 +1,28 @@
 body {
     margin: 0;
-    height: 100vh;
-    width: 100vw;
-    background: linear-gradient(90deg, #f685bf,#d37df3); 
-    box-shadow: 1100px 400px 300px 300px #f6859a;
+    background: linear-gradient(90deg, #f685bf,#d37df3);
 }
 
-h1 {
+.home-title {
     color: rgb(255, 255, 255);
     font-size: 8.125em;
     font-family:'loving season';
-    font-weight:normal;
+    font-weight: normal;
     text-shadow: 1px 1px 1px rgb(0, 0, 0);
-    
+
     position: fixed;
     top: 20%;
     left: 25%;
     transform: translate(-50%, -50%);
 }
 
-p {
+.home-subtitle {
     color: #f3b6b6;
     font-size: 4.375em;
     font-family:'your doodle font';
-    font-weight:normal;
+    font-weight: normal;
     text-shadow: 1px 1px 1px #010101;
-    
+
     position: fixed;
     top: 40%;
     left: 25%;
@@ -76,14 +73,19 @@ p {
 }
 
 .letter.r {
+    font-family: 'Loving season';
     position: fixed;
-    top: 5%;
+    top: 10%;
     left: 75%;
-    font-size: 400px;
+    transform: translate(-50%, -50%);
+    
+    font-size: 25em;
     color: #f685bf;
     text-shadow: 10px 10px 1px #ffffff;
+    line-height: 1;
+    font-weight: normal;
+     filter: drop-shadow(0 0 40px #f6859a) drop-shadow(0 0 100px #ffcc99);
 }
-
 .projects-title {
     color: rgb(255, 255, 255);
     font-size: 3.75em;
@@ -159,7 +161,7 @@ p {
     transform: translate(-50%, -50%);
 }
 
-.drop.message {
+.drop-message {
     color:#f3b6b6;
     font-size: 2em;
     font-family:'start story', sans-serif;
